@@ -1,0 +1,164 @@
+/* Reusable UI Components */
+
+/* Header */
+.site-header {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* Logo */
+.logo {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--color-primary);
+}
+
+/* Navigation */
+.site-nav a,
+.footer-nav a {
+    color: var(--color-muted);
+    font-weight: 600;
+    transition: color var(--transition-base);
+}
+
+.site-nav a:hover,
+.footer-nav a:hover {
+    color: var(--color-primary);
+}
+
+.site-nav a[aria-current="page"] {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Header controls */
+.theme-toggle,
+.menu-toggle {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-size: 1.25rem;
+    transition: background-color var(--transition-base);
+}
+
+.theme-toggle:hover,
+.menu-toggle:hover {
+    background-color: var(--color-soft);
+}
+
+/* Buttons */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 24px;
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    text-align: center;
+    transition:
+        background-color var(--transition-base),
+        color var(--transition-base),
+        transform var(--transition-base);
+}
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+.button--primary {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+.button--primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.button--outline {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.button--outline:hover {
+    background-color: var(--color-soft);
+}
+
+.button--light {
+    background-color: #FFFFFF;
+    color: #065F46;
+}
+
+.button--light:hover {
+    background-color: #D1FAE5;
+}
+
+/* Section label */
+.eyebrow {
+    color: var(--color-primary);
+    font-size: var(--font-sm);
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading > p:last-child {
+    color: var(--color-muted);
+}
+
+/* Cards */
+.card {
+    min-width: 0;
+    padding: var(--space-xl);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-base);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card p {
+    margin-bottom: 0;
+    color: var(--color-muted);
+}
+
+/* Card icons */
+.card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: var(--space-lg);
+    border-radius: var(--radius-md);
+    background-color: var(--color-soft);
+    color: var(--color-primary);
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+/* Footer */
+.site-footer {
+    padding-block: var(--space-xl);
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+}
+
+.site-footer p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+}

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore flexible ClearPay pricing plans
+          and calculate your subscription cost.">
+
+    <title>Pricing | ClearPay</title>
+
+    <link rel="stylesheet" href="./css/tokens.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages.css">
+    <link rel="stylesheet" href="./css/animations.css">
+
+    <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+
+<div id="header-placeholder"></div>
+
+<main>
+
+    <!-- Pricing Hero -->
+    <section class="page-hero pricing-hero">
+        <div class="container">
+
+            <p class="page-hero__label">
+                Simple Pricing
+            </p>
+
+            <h1 class="page-hero__title">
+                Choose the right plan for you
+            </h1>
+
+            <p class="page-hero__description">
+                Flexible plans for every financial journey.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section class="section pricing">
+        <div class="container">
+
+            <h2 class="section-title reveal">
+                Find your perfect plan
+            </h2>
+
+            <!-- Billing Toggle -->
+            <div class="billing-toggle"
+                 role="group"
+                 aria-label="Billing period">
+
+                <button
+                        type="button"
+                        class="billing-toggle__button is-active"
+                        data-billing="monthly"
+                        aria-pressed="true">
+                    Monthly
+                </button>
+
+                <button
+                        type="button"
+                        class="billing-toggle__button"
+                        data-billing="yearly"
+                        aria-pressed="false">
+                    Yearly
+                    <span class="billing-toggle__discount">
+                        Save 20%
+                    </span>
+                </button>
+
+            </div>
+
+            <!-- Pricing Grid -->
+            <div class="pricing-grid">
+
+                <!-- Basic Plan -->
+                <article class="pricing-card reveal">
+
+                    <h3 class="pricing-card__title">
+                        Basic
+                    </h3>
+
+                    <p class="pricing-card__description">
+                        Perfect for personal finance management.
+                    </p>
+
+                    <div class="pricing-card__price">
+                        <span data-price="basic">$9</span>
+                        <span class="pricing-card__period">
+                            / month
+                        </span>
+                    </div>
+
+                    <ul class="pricing-card__features">
+                        <li>Instant payments</li>
+                        <li>Expense tracking</li>
+                        <li>Basic financial reports</li>
+                        <li>Email support</li>
+                    </ul>
+
+                    <button
+                            type="button"
+                            class="btn btn--outline pricing-card__button"
+                            data-select-plan="basic">
+                        Choose Basic
+                    </button>
+
+                </article>
+
+                <!-- Pro Plan -->
+                <article class="pricing-card pricing-card--featured reveal">
+
+                    <span class="pricing-card__badge">
+                        Most Popular
+                    </span>
+
+                    <h3 class="pricing-card__title">
+                        Pro
+                    </h3>
+
+                    <p class="pricing-card__description">
+                        Ideal for professionals and growing businesses.
+                    </p>
+
+                    <div class="pricing-card__price">
+                        <span data-price="pro">$19</span>
+                        <span class="pricing-card__period">
+                            / month
+                        </span>
+                    </div>
+
+                    <ul class="pricing-card__features">
+                        <li>Everything in Basic</li>
+                        <li>Advanced financial analytics</li>
+                        <li>Global transfers</li>
+                        <li>Priority support</li>
+                    </ul>
+
+                    <button
+                            type="button"
+                            class="btn btn--primary pricing-card__button"
+                            data-select-plan="pro">
+                        Choose Pro
+                    </button>
+
+                </article>
+
+                <!-- Business Plan -->
+                <article class="pricing-card reveal">
+
+                    <h3 class="pricing-card__title">
+                        Business
+                    </h3>
+
+                    <p class="pricing-card__description">
+                        Powerful tools for teams and organizations.
+                    </p>
+
+                    <div class="pricing-card__price">
+                        <span data-price="business">$39</span>
+                        <span class="pricing-card__period">
+                            / month
+                        </span>
+                    </div>
+
+                    <ul class="pricing-card__features">
+                        <li>Everything in Pro</li>
+                        <li>Team management</li>
+                        <li>Advanced security</li>
+                        <li>Dedicated support</li>
+                    </ul>
+
+                    <button
+                            type="button"
+                            class="btn btn--outline pricing-card__button"
+                            data-select-plan="business">
+                        Choose Business
+                    </button>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pricing Calculator -->
+    <section class="section calculator"
+             id="pricing-calculator">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Calculate your cost
+            </h2>
+
+            <p class="calculator__description">
+                Estimate your subscription price based on
+                your plan and number of users.
+            </p>
+
+            <div class="calculator__layout reveal">
+
+                <div class="calculator__controls">
+
+                    <div class="calculator__field">
+
+                        <label for="calculator-plan">
+                            Choose your plan
+                        </label>
+
+                        <select id="calculator-plan">
+                            <option value="basic">
+                                Basic
+                            </option>
+
+                            <option value="pro" selected>
+                                Pro
+                            </option>
+
+                            <option value="business">
+                                Business
+                            </option>
+                        </select>
+
+                    </div>
+
+                    <div class="calculator__field">
+
+                        <label for="calculator-users">
+                            Number of users:
+                            <output id="users-count"
+                                    for="calculator-users">
+                                5
+                            </output>
+                        </label>
+
+                        <input
+                                type="range"
+                                id="calculator-users"
+                                min="1"
+                                max="50"
+                                value="5"
+                                step="1">
+
+                        <div class="calculator__range-labels">
+                            <span>1 user</span>
+                            <span>50 users</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Calculator Result -->
+                <div class="calculator__result"
+                     aria-live="polite">
+
+                    <p>Estimated monthly cost</p>
+
+                    <strong id="monthly-cost">
+                        $95.00
+                    </strong>
+
+                    <p>
+                        <span id="yearly-cost">
+                            $1,140.00
+                        </span>
+                        / year
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+        <div class="container">
+
+            <div class="cta pricing-cta reveal">
+
+                <h2>Need help choosing a plan?</h2>
+
+                <p>Our team is here to help you.</p>
+
+                <a href="./contact.html"
+                   class="btn btn--light">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+
+</body>
+</html>

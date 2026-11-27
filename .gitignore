@@ -1,0 +1,18 @@
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

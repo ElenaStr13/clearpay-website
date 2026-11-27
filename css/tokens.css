@@ -1,0 +1,101 @@
+ /* ClearPay Design Tokens */
+
+:root {
+  /* Brand colors */
+  --color-primary: #047857;
+  --color-primary-hover: #065F46;
+  --color-accent: #10B981;
+  --color-soft: #D1FAE5;
+
+  /* Background colors */
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-dark: #0F172A;
+
+  /* Text colors */
+  --color-text: #0F172A;
+  --color-muted: #475569;
+  --color-on-primary: #FFFFFF;
+
+  /* UI colors */
+  --color-border: #CBD5E1;
+  --color-success: #047857;
+  --color-error: #B91C1C;
+  --color-focus: #047857;
+
+  /* Typography */
+  --font-family: Arial, Helvetica, sans-serif;
+
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-base: 1rem;
+  --font-md: 1.125rem;
+  --font-lg: 1.25rem;
+
+  --font-h1: clamp(2rem, 5vw, 4rem);
+  --font-h2: clamp(1.75rem, 3vw, 2.75rem);
+  --font-h3: clamp(1.25rem, 2vw, 1.5rem);
+
+  --line-height: 1.6;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 16px 48px rgba(15, 23, 42, 0.15);
+
+  /* Layout */
+  --container-width: 1280px;
+  --container-padding: clamp(16px, 4vw, 48px);
+  --section-padding: clamp(48px, 7vw, 96px);
+
+  /* Animation */
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 600ms ease;
+
+  color-scheme: light;
+}
+
+/* Dark theme */
+:root[data-theme="dark"] {
+  --color-primary: #34D399;
+  --color-primary-hover: #6EE7B7;
+  --color-accent: #10B981;
+  --color-soft: #064E3B;
+
+  --color-bg: #0F172A;
+  --color-surface: #1E293B;
+  --color-dark: #020617;
+
+  --color-text: #F1F5F9;
+  --color-muted: #CBD5E1;
+  --color-on-primary: #052E16;
+
+  --color-border: #475569;
+  --color-success: #6EE7B7;
+  --color-error: #FCA5A5;
+  --color-focus: #34D399;
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.4);
+
+  color-scheme: dark;
+}
