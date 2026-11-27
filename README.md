@@ -12,7 +12,7 @@ accessibility, and interactive user interfaces.
 
 ## Live Demo
 
-Coming soon.
+https://elenastr13.github.io/clearpay-website/git
 
 ## Website Pages
 
